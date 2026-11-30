@@ -1,6 +1,6 @@
-# Context Engineering & Memory: Cortex PM Chief-of-Staff Agent
+# Choose What Each Agent Step Is Allowed to See: Cortex PM Chief-of-Staff Agent
 
-> Module 4 · Context Engineering & Memory
+> Module 4 · Choose What Each Agent Step Is Allowed to See
 >
 > ✅ **What this validates:** the agent reasons on the right, safe inputs, by the end you'll have proven a context budget, per-source retrieve-vs-long-context decisions, and a memory map with risk mitigations.
 >
